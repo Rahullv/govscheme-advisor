@@ -1,0 +1,479 @@
+Scheme: PM Kisan Samman Nidhi
+Category: Farmer
+Level: Central
+Description: Direct income support scheme providing financial assistance to all landholding farmer families across India in three equal installments per year directly into bank accounts.
+Eligibility: All landholding farmers with cultivable land. Excludes income tax payers, institutional landholders, and government employees receiving pension above Rs 10,000 per month.
+Benefits: Rs 6,000 per year paid in three installments of Rs 2,000 each via Direct Benefit Transfer to bank account.
+Apply Link: https://pmkisan.gov.in
+
+Scheme: Pradhan Mantri Fasal Bima Yojana
+Category: Farmer
+Level: Central
+Description: Comprehensive crop insurance scheme providing financial support to farmers suffering crop loss or damage due to unforeseen events like natural calamities, pests, and diseases.
+Eligibility: All farmers including sharecroppers and tenant farmers growing notified crops in notified areas. Compulsory for loanee farmers, voluntary for non-loanee farmers.
+Benefits: Insurance coverage for losses due to prevented sowing, mid-season adversity, post-harvest losses, and localized calamities. Premium as low as 2% for Kharif, 1.5% for Rabi crops.
+Apply Link: https://pmfby.gov.in
+
+Scheme: Kisan Credit Card
+Category: Farmer
+Level: Central
+Description: Provides farmers with timely and adequate credit support for their agricultural operations, post-harvest expenses, consumption requirements, and maintenance of farm assets through a flexible credit system.
+Eligibility: All farmers, tenant farmers, oral lessees, sharecroppers, Self Help Groups and Joint Liability Groups of farmers including those engaged in allied and non-farm activities.
+Benefits: Flexible revolving credit up to Rs 3 lakh at 4% interest per annum with prompt repayment incentive. Includes RuPay debit card and personal accident insurance cover of Rs 2 lakh.
+Apply Link: https://www.nabard.org/content1.aspx?id=572
+
+Scheme: PM Kisan Mandhan Yojana
+Category: Farmer
+Level: Central
+Description: Voluntary and contributory pension scheme for small and marginal farmers to provide social security during old age when they can no longer do physical agricultural work.
+Eligibility: Small and marginal farmers aged 18 to 40 years with cultivable land of 2 hectares or less. Must not be enrolled in any other government pension scheme.
+Benefits: Monthly pension of Rs 3,000 per month after attaining 60 years of age. Government contributes matching amount. Family pension of 50% to spouse on subscriber's death.
+Apply Link: https://pmkmy.gov.in
+
+Scheme: Soil Health Card Scheme
+Category: Farmer
+Level: Central
+Description: Issues soil health cards to farmers containing crop-wise recommendations of nutrients and fertilizers required for individual farms based on actual soil testing to improve productivity.
+Eligibility: All farmers across India regardless of land holding size. Cards issued every two years for soil nutrient status monitoring.
+Benefits: Free soil testing, crop-wise nutrient and fertilizer recommendations, potential reduction in input costs by 8 to 10 percent, improved soil fertility management and crop yield.
+Apply Link: https://soilhealth.dac.gov.in
+
+Scheme: Pradhan Mantri Krishi Sinchayee Yojana
+Category: Farmer
+Level: Central
+Description: Aims to expand cultivable area under assured irrigation, improve on-farm water use efficiency, introduce sustainable conservation practices, and explore feasibility of reusing treated municipal water for peri-urban agriculture.
+Eligibility: All farmers with emphasis on small and marginal farmers and areas with low groundwater table. Implemented through state governments.
+Benefits: Micro irrigation support covering up to 55% subsidy for small and marginal farmers and 45% for other farmers on drip and sprinkler systems. Improved water productivity.
+Apply Link: https://pmksy.gov.in
+
+Scheme: eNAM National Agriculture Market
+Category: Farmer
+Level: Central
+Description: Pan-India electronic trading portal that networks existing APMC mandis to create a unified national market for agricultural commodities enabling transparent price discovery.
+Eligibility: Farmers, Farmer Producer Organizations, traders, and commission agents registered with APMC mandis. Requires Aadhaar and active bank account.
+Benefits: Transparent price discovery, reduced transaction costs, online payment directly to bank account, real-time price information from multiple markets, and reduced dependence on middlemen.
+Apply Link: https://www.enam.gov.in
+
+Scheme: Pradhan Mantri Awas Yojana Gramin
+Category: Housing
+Level: Central
+Description: Provides financial assistance to eligible rural households for construction of pucca houses with basic amenities to achieve the goal of Housing for All in rural areas.
+Eligibility: Households from BPL category, SC, ST communities, freed bonded labourers, minorities, and Persons with Disabilities in rural areas without a pucca house.
+Benefits: Financial assistance of Rs 1.20 lakh in plain areas and Rs 1.30 lakh in hilly, difficult, and integrated action plan districts. Includes toilet, LPG connection, electricity.
+Apply Link: https://pmayg.nic.in
+
+Scheme: Pradhan Mantri Awas Yojana Urban
+Category: Housing
+Level: Central
+Description: Urban housing scheme to ensure affordable housing to urban poor including slum dwellers through four verticals covering beneficiary-led construction and credit linked subsidy.
+Eligibility: EWS families with income up to Rs 3 lakh, LIG with Rs 3 to 6 lakh, MIG-I with Rs 6 to 12 lakh, MIG-II with Rs 12 to 18 lakh annual income. Must not own pucca house.
+Benefits: Central assistance of Rs 1.5 lakh for EWS beneficiaries. Interest subsidy of 6.5% for EWS/LIG on loans up to Rs 6 lakh. Subsidies for MIG categories also available.
+Apply Link: https://pmaymis.gov.in
+
+Scheme: Jal Jeevan Mission
+Category: Housing
+Level: Central
+Description: Aims to provide safe and adequate drinking water through individual household tap connections to all rural households in India ensuring every rural home has functional tap connection.
+Eligibility: Rural households without functional household tap connection. Priority to Scheduled Caste and Scheduled Tribe habitations, aspirational districts, and water-quality-affected areas.
+Benefits: Functional household tap connection providing 55 litres per capita per day of safe drinking water. Water quality testing at regular intervals. Operation and maintenance support.
+Apply Link: https://jaljeevanmission.gov.in
+
+Scheme: Pradhan Mantri Ujjwala Yojana
+Category: Women
+Level: Central
+Description: Scheme to provide clean cooking fuel LPG connections to women from Below Poverty Line households to protect their health and reduce dependence on traditional biomass fuels.
+Eligibility: Women from BPL households, SC/ST families, PMAY-G beneficiaries, AAY beneficiaries, forest dwellers, most backward classes, tea garden and ex-tea garden tribes, and river island dwellers.
+Benefits: Free LPG connection with security deposit waiver, first refill free, EMI facility for gas stove purchase. Eight free refills per year provided under extended scheme for first year.
+Apply Link: https://www.pmuy.gov.in
+
+Scheme: Beti Bachao Beti Padhao
+Category: Women
+Level: Central
+Description: Multi-sectoral campaign to address gender-biased sex selective elimination, ensure survival and protection of the girl child, and promote education and participation of girls.
+Eligibility: All households with girl children, especially in districts with poor Child Sex Ratio. Implemented through health, education, and women and child development departments.
+Benefits: Awareness programs, improved facilities in schools for girl students, scholarships, conditional cash transfer, enforcement against sex determination tests, and community mobilization.
+Apply Link: https://wcd.nic.in/bbbp-schemes
+
+Scheme: Sukanya Samriddhi Yojana
+Category: Women
+Level: Central
+Description: Small savings investment scheme for girl child launched as part of Beti Bachao Beti Padhao campaign offering high interest rates and tax benefits for girl child education and marriage expenses.
+Eligibility: Parents or legal guardians of girl child below 10 years of age. Maximum two accounts per family, one account per girl child. Girl must be Indian citizen.
+Benefits: Current interest rate of 8.2% per annum compounded annually. Tax deduction under Section 80C up to Rs 1.5 lakh. Tax-free maturity amount. Partial withdrawal allowed at age 18.
+Apply Link: https://www.india.gov.in/sukanya-samriddhi-yojna
+
+Scheme: Pradhan Mantri Matru Vandana Yojana
+Category: Women
+Level: Central
+Description: Maternity benefit programme providing cash incentives to pregnant and lactating mothers for first living child to compensate for wage loss and ensure proper rest and nutrition during pregnancy.
+Eligibility: Pregnant women and lactating mothers for first child excluding those who are central or state government employees receiving similar benefits. Age 19 years or above.
+Benefits: Cash benefit of Rs 5,000 in three installments directly to bank account linked to fulfilling conditions related to antenatal care registration, at least one prenatal checkup, and child immunization.
+Apply Link: https://pmmvy.wcd.gov.in
+
+Scheme: Mahila Shakti Kendra
+Category: Women
+Level: Central
+Description: Provides platform to rural women for skill development, employment, digital literacy, health, nutrition, and convergence of government schemes through community engagement.
+Eligibility: Women in rural areas especially from economically weaker sections and SC/ST communities. Works through ICDS infrastructure across 115 most backward districts.
+Benefits: Skill training, livelihood support, digital literacy programs, awareness about government schemes, community monitoring, volunteer student engagement, and linkage to various government programs.
+Apply Link: https://wcd.nic.in/schemes/mahila-shakti-kendra
+
+Scheme: One Stop Centre Sakhi
+Category: Women
+Level: Central
+Description: Integrated support and assistance to women affected by violence both in private and public spaces through coordinated services under one roof for crisis and post-crisis intervention.
+Eligibility: All women above 18 years of age affected by violence regardless of caste, class, religion, region, sexual orientation, or marital status. 24-hour service available.
+Benefits: Emergency and non-emergency crisis response, medical assistance, police facilitation, legal counselling, psycho-social counselling, temporary shelter for 5 days, video conferencing.
+Apply Link: https://wcd.nic.in/schemes/one-stop-centre-scheme
+
+Scheme: National Scholarship Portal
+Category: Student
+Level: Central
+Description: One-stop platform for students from pre-matric to post-matric levels to apply for various scholarships provided by central and state governments covering multiple community categories.
+Eligibility: Students from SC, ST, OBC, Minority, EWS and differently-abled categories studying in recognized institutions. Income limit and merit criteria vary by specific scholarship.
+Benefits: Scholarships ranging from Rs 1,000 to Rs 20,000 per year covering tuition, hostel, book allowance, and other educational expenses depending on scholarship type and education level.
+Apply Link: https://scholarships.gov.in
+
+Scheme: Post Matric Scholarship for SC Students
+Category: Student
+Level: Central
+Description: Provides financial assistance to Scheduled Caste students pursuing post-matriculation education to enable them to complete their education by covering various educational expenses.
+Eligibility: SC students whose parental income does not exceed Rs 2.50 lakh per annum pursuing studies from Class 11 to PhD level in recognized institutions.
+Benefits: Maintenance allowance, reimbursement of compulsory non-refundable fees, book allowance, transport allowance, study tour charges, and thesis typing charges based on course level.
+Apply Link: https://scholarships.gov.in/fresh/loginPage
+
+Scheme: Central Sector Scheme of Scholarships
+Category: Student
+Level: Central
+Description: Scholarship for meritorious students from low income families pursuing higher education to reduce financial barriers and decrease dropout rate at undergraduate and postgraduate levels.
+Eligibility: Students scoring above 80th percentile in Class 12 board exams with family income not exceeding Rs 8 lakh per annum. Must be enrolled in regular degree programs in recognized institutions.
+Benefits: Rs 10,000 per annum for first three years of undergraduate and postgraduate courses and Rs 20,000 per annum for professional courses in fourth and fifth year.
+Apply Link: https://scholarships.gov.in
+
+Scheme: National Means cum Merit Scholarship Scheme
+Category: Student
+Level: Central
+Description: Scholarships for meritorious students from economically weaker sections to arrest their dropout at class VIII and encourage them to continue education through secondary stage.
+Eligibility: Students studying in Class IX in government or government-aided schools with family income below Rs 3.5 lakh per annum who qualify the state-level NMMS examination.
+Benefits: Rs 12,000 per annum paid at Rs 1,000 per month from Class IX to Class XII. Renewed annually based on satisfactory academic performance in the previous class.
+Apply Link: https://scholarships.gov.in
+
+Scheme: PM CARES for Children
+Category: Student
+Level: Central
+Description: Comprehensive support scheme for children who lost both parents or surviving parent or legal guardian to COVID-19 ensuring their education, health, and financial security.
+Eligibility: Children below 18 years of age who lost both parents or the surviving parent to COVID-19 between March 11, 2020 and February 28, 2022.
+Benefits: Corpus of Rs 10 lakh on attaining 18 years of age, monthly stipend from 18 to 23 years, free education in government schools, scholarship for higher education, health insurance of Rs 5 lakh.
+Apply Link: https://pmcaresforchildren.in
+
+Scheme: Atal Innovation Mission
+Category: Student
+Level: Central
+Description: Flagship initiative to promote innovation and entrepreneurship culture across India through Atal Tinkering Labs in schools, Atal Incubation Centers, and innovation challenges.
+Eligibility: School students for Atal Tinkering Labs, university students and startups for incubation support. Open to all ages for innovation challenges and hackathons.
+Benefits: Atal Tinkering Labs receive Rs 20 lakh grant for 5 years. Incubation centers receive up to Rs 10 crore. Mentorship, workshops, seed funding, and national recognition for innovators.
+Apply Link: https://aim.gov.in
+
+Scheme: Ayushman Bharat Pradhan Mantri Jan Arogya Yojana
+Category: Health
+Level: Central
+Description: World's largest government-funded health insurance scheme providing cashless and paperless secondary and tertiary care hospitalization coverage to poor and vulnerable families.
+Eligibility: Families identified based on SECC 2011 data covering deprived rural and urban occupational categories. Covers approximately 10.74 crore families or 50 crore individuals. No cap on family size.
+Benefits: Health cover of Rs 5 lakh per family per year for secondary and tertiary care hospitalization at empanelled hospitals. Pre and post-hospitalization expenses covered. No premium from beneficiary.
+Apply Link: https://pmjay.gov.in
+
+Scheme: Pradhan Mantri Suraksha Bima Yojana
+Category: Health
+Level: Central
+Description: Accident insurance scheme offering coverage for death or disability due to accident to bank account holders at a nominal premium of Rs 20 per year deducted automatically.
+Eligibility: Bank account holders in the age group of 18 to 70 years. Must give consent for auto-debit from savings bank account. Aadhaar linked to bank account preferred.
+Benefits: Rs 2 lakh for accidental death or permanent total disability. Rs 1 lakh for permanent partial disability. Cover period from June 1 to May 31 renewed annually.
+Apply Link: https://jansuraksha.gov.in
+
+Scheme: Pradhan Mantri Jeevan Jyoti Bima Yojana
+Category: Health
+Level: Central
+Description: Life insurance scheme covering death due to any reason at an affordable premium of Rs 436 per annum auto-debited from savings bank account of the policyholder.
+Eligibility: People in the age group 18 to 50 years with savings bank accounts who give their consent to join and enable auto-debit. Cover continues till 55 years of age.
+Benefits: Life insurance cover of Rs 2 lakh for death due to any reason including natural and accidental causes. Annual renewable policy with auto-renewal option through bank.
+Apply Link: https://jansuraksha.gov.in
+
+Scheme: Rashtriya Swasthya Bima Yojana
+Category: Health
+Level: Central
+Description: Health insurance scheme providing cashless access to quality health care for BPL families and other vulnerable groups through smart card based cashless hospitalization.
+Eligibility: BPL families in both organized and unorganized sector, construction workers, MGNREGA workers, licensed railway porters, domestic workers, sanitation workers, and beedi workers.
+Benefits: Health insurance cover of Rs 30,000 per family per year. Smart card for cashless treatment at empanelled hospitals. Transport allowance of Rs 100 per visit maximum Rs 1,000 per year.
+Apply Link: https://rsby.gov.in
+
+Scheme: National Health Mission
+Category: Health
+Level: Central
+Description: Comprehensive health program addressing healthcare needs through ASHA workers, mobile medical units, free medicines, free diagnostics, emergency transport, and maternal and child health services.
+Eligibility: All citizens with priority to rural, tribal, remote areas, BPL families, SC/ST populations, and women and children in underserved communities. Different components have specific criteria.
+Benefits: Free maternal and child health services, ASHA worker home visits, free essential medicines at public facilities, free diagnostics, 108 ambulance service, Janani Suraksha Yojana cash incentives.
+Apply Link: https://nhm.gov.in
+
+Scheme: Mahatma Gandhi National Rural Employment Guarantee Act
+Category: Employment
+Level: Central
+Description: Provides legal guarantee of at least 100 days of wage employment per financial year to every rural household whose adult members volunteer to do unskilled manual work.
+Eligibility: Adult members of any rural household who volunteer for unskilled manual work. No income criteria. Must register with local Gram Panchayat to obtain job card.
+Benefits: Minimum 100 days employment per year at statutory minimum wages. Work provided within 5 km radius. Unemployment allowance if work not provided. Work site facilities including shade, water, and first aid.
+Apply Link: https://nrega.nic.in
+
+Scheme: Pradhan Mantri Mudra Yojana
+Category: Employment
+Level: Central
+Description: Provides loans up to Rs 10 lakh to non-corporate, non-farm small and micro enterprises to fund income generating activities in manufacturing, trading, and services sectors.
+Eligibility: Non-corporate small business entities, proprietorships, partnership firms, and individuals seeking loans for income-generating activities. No collateral required. Three loan categories available.
+Benefits: Shishu loans up to Rs 50,000, Kishor loans from Rs 50,001 to Rs 5 lakh, Tarun loans from Rs 5 lakh to Rs 10 lakh. Mudra RuPay debit card issued. No processing fee.
+Apply Link: https://www.mudra.org.in
+
+Scheme: Pradhan Mantri Jan Dhan Yojana
+Category: Employment
+Level: Central
+Description: National mission for financial inclusion ensuring access to financial services like banking, savings, deposits, remittance, credit, insurance, and pension to unbanked households.
+Eligibility: Any Indian citizen above 10 years of age who does not have a bank account. No minimum balance requirement. Can be opened at any bank branch or Business Correspondent.
+Benefits: Zero balance savings account, RuPay debit card with Rs 2 lakh accident insurance, Rs 30,000 life insurance, overdraft facility up to Rs 10,000, and access to pension and insurance products.
+Apply Link: https://pmjdy.gov.in
+
+Scheme: Skill India Mission PMKVY
+Category: Employment
+Level: Central
+Description: Pradhan Mantri Kaushal Vikas Yojana enables large numbers of Indian youth to take up industry-relevant skill training to secure better livelihoods through short-term skill courses.
+Eligibility: Indian nationals who are school or college dropouts or unemployed seeking skill training. No minimum educational qualification for most courses. Age group 15 to 45 years.
+Benefits: Free short-term skill training of 3 weeks to 3 months, monetary reward of Rs 500 per day during training, placement assistance, recognized certification, and recognition of prior learning.
+Apply Link: https://pmkvyofficial.org
+
+Scheme: Stand Up India
+Category: Employment
+Level: Central
+Description: Facilitates bank loans to at least one SC/ST borrower and one woman borrower per bank branch for setting up greenfield enterprises in manufacturing, services, or trading sectors.
+Eligibility: SC/ST and women entrepreneurs above 18 years. Enterprise must be in non-farm sector. For non-individual enterprises, 51% shareholding must be held by SC/ST or women beneficiary.
+Benefits: Bank loan from Rs 10 lakh to Rs 1 crore for greenfield enterprise setup. Convergence with NCGTC credit guarantee cover. Handholding support through SIDBI and NABARD. Rs 10 lakh working capital.
+Apply Link: https://www.standupmitra.in
+
+Scheme: Deen Dayal Upadhyaya Grameen Kaushalya Yojana
+Category: Employment
+Level: Central
+Description: Placement-linked skill training scheme for rural youth from poor families aimed at adding diversity to income sources and catering to career aspirations through industry-relevant training.
+Eligibility: Rural youth aged 15 to 35 years from households covered under SECC. Age limit relaxed to 45 for SC/ST, women, and persons with disabilities. Family income less than Rs 1 lakh.
+Benefits: Free skill training, post-training job placement guaranteed, Rs 10 lakh insurance during training, transport and accommodation support, industry-recognized certification and monthly wages after placement.
+Apply Link: https://ddugky.gov.in
+
+Scheme: Atal Pension Yojana
+Category: Employment
+Level: Central
+Description: Government-backed pension scheme focused on workers in unorganized sector encouraging voluntary savings for retirement with guaranteed minimum pension amounts at age 60.
+Eligibility: Indian citizens aged 18 to 40 years with savings bank account. Not covered under any statutory social security scheme. Income tax payers ineligible from 2022.
+Benefits: Guaranteed minimum monthly pension of Rs 1,000 to Rs 5,000 from age 60 based on contribution. Same pension to spouse after death. Return of entire corpus to nominee after death of both.
+Apply Link: https://npscra.nsdl.co.in/scheme-details.php
+
+Scheme: PM Vishwakarma Yojana
+Category: Employment
+Level: Central
+Description: Support scheme for artisans and craftspeople working in 18 traditional trades providing recognition, skill upgradation, technology access, credit support, and market linkages.
+Eligibility: Artisans and craftspeople engaged in 18 traditional trades including carpentry, blacksmithing, goldsmithing, pottery, weaving, leather work, tailoring, and fishing net making. One per family.
+Benefits: PM Vishwakarma certificate and ID card, collateral-free credit at 5% interest up to Rs 1 lakh in first tranche and Rs 2 lakh in second, skill training with Rs 500 daily stipend, toolkit incentive.
+Apply Link: https://pmvishwakarma.gov.in
+
+Scheme: PM SVANidhi Street Vendor Credit
+Category: Employment
+Level: Central
+Description: Micro-credit facility for street vendors to resume livelihoods affected by COVID-19 lockdown providing affordable collateral-free working capital loans with digital transaction incentives.
+Eligibility: Street vendors who were vending on or before March 24, 2020 in urban areas with vending certificate or letter of recommendation from Urban Local Bodies.
+Benefits: Working capital loan of Rs 10,000 initially, enhanced to Rs 20,000 and then Rs 50,000 on timely repayment. 7% annual interest subsidy. Monthly cashback of Rs 100 on digital transactions.
+Apply Link: https://pmsvanidhi.mohua.gov.in
+
+Scheme: Mukhyamantri Kanya Sumangala Yojana
+Category: Women
+Level: State
+Description: Uttar Pradesh government scheme providing financial support to girl child at six critical stages of life from birth through graduation to promote girl child welfare and education.
+Eligibility: Families resident in Uttar Pradesh with annual income up to Rs 3 lakh. Maximum two girls per family. Girl child must be born on or after April 1, 2019 for birth category.
+Benefits: Rs 2,000 at birth, Rs 1,000 after immunization at 6 months, Rs 2,000 on Class 1 admission, Rs 2,000 on Class 6 admission, Rs 3,000 on Class 9 admission, Rs 5,000 on graduation.
+Apply Link: https://mksy.up.gov.in
+
+Scheme: Ladli Behna Yojana
+Category: Women
+Level: State
+Description: Madhya Pradesh government flagship scheme providing monthly financial assistance to women for their economic independence, self-reliance, and overall empowerment.
+Eligibility: Married women of Madhya Pradesh aged 21 to 60 years with family income below Rs 2.5 lakh per year. Must not be income tax payer or government employee.
+Benefits: Rs 1,250 per month directly transferred to bank account totaling Rs 15,000 per year. Amount to be gradually increased over time. Additional benefits linked to other state schemes.
+Apply Link: https://cmladlibahna.mp.gov.in
+
+Scheme: Rythu Bandhu Scheme
+Category: Farmer
+Level: State
+Description: Telangana investment support scheme providing direct financial assistance to farmers every crop season for purchasing agricultural inputs like seeds, fertilizers, and pesticides.
+Eligibility: All farmers owning agricultural land in Telangana state as per records. Both pattadar passbook holders and tenant farmers with land records are eligible for the scheme.
+Benefits: Rs 5,000 per acre per crop season paid before sowing, amounting to Rs 10,000 per acre per year directly transferred to farmer bank account.
+Apply Link: https://rythubandhu.telangana.gov.in
+
+Scheme: KALIA Yojana
+Category: Farmer
+Level: State
+Description: Odisha comprehensive livelihood and income augmentation scheme providing financial assistance to farmers and landless agricultural households for cultivation and allied activities.
+Eligibility: Small and marginal farmers, landless agricultural households, and vulnerable agricultural households in Odisha. Excludes income tax payers and government servants.
+Benefits: Rs 25,000 per farming family over five seasons for crop cultivation input support. Rs 12,500 for landless farm labourer families. Rs 2,000 for vulnerable groups for food security.
+Apply Link: https://kalia.odisha.gov.in
+
+Scheme: Amma Vodi
+Category: Student
+Level: State
+Description: Andhra Pradesh scheme incentivizing mothers of school-age children living below poverty line to send children to school by providing direct financial support.
+Eligibility: Mothers living below poverty line whose children are enrolled and attending government schools from Classes 1 to 12. Applied through MeeSeva centers with school enrollment proof.
+Benefits: Rs 15,000 per year per child studying in government schools transferred directly to mother's bank account. Helps cover school supplies, uniforms, transport, and other education expenses.
+Apply Link: https://ammavodi.ap.gov.in
+
+Scheme: Mukhyamantri Chiranjeevi Swasthya Bima Yojana
+Category: Health
+Level: State
+Description: Rajasthan government health insurance scheme providing cashless treatment to every family in the state at empanelled government and private hospitals for a comprehensive list of diseases.
+Eligibility: All families of Rajasthan. Small and marginal farmers, BPL families, and contract workers get free insurance. Other families pay Rs 850 per year as premium to join.
+Benefits: Rs 10 lakh cashless treatment per year at empanelled hospitals. Over 1,600 disease packages covered including COVID-19. All pre-existing diseases covered from day one. Cashless facility.
+Apply Link: https://chiranjeevi.rajasthan.gov.in
+
+Scheme: YSR Cheyutha
+Category: Women
+Level: State
+Description: Andhra Pradesh financial support scheme for women from BC, SC, ST, and minority communities in the 45 to 60 age group to help set up livelihood activities.
+Eligibility: Women of Andhra Pradesh aged 45 to 60 years belonging to BC, SC, ST, or minority communities with annual family income not exceeding Rs 1.5 lakh.
+Benefits: Rs 18,750 per quarter totaling Rs 75,000 per year for four years to support livelihood activities. Direct transfer to beneficiary bank account through DBT mechanism.
+Apply Link: https://ysrcheyutha.ap.gov.in
+
+Scheme: Maharashtra Swadhar Yojana
+Category: Student
+Level: State
+Description: Maharashtra government scheme providing financial assistance to SC and NB Buddhist students staying outside government hostels for boarding, lodging, and other educational expenses.
+Eligibility: SC/NB Buddhist students of Maharashtra who have passed Class 10 or 12 and are studying in recognized institutions from Class 11 and above. Not receiving hostel facility.
+Benefits: Rs 51,000 per year in Mumbai, Rs 43,000 in other municipal corporations, Rs 38,000 in other cities, covering maintenance allowance, medical allowance, and other educational expenses.
+Apply Link: https://sjsa.maharashtra.gov.in
+
+Scheme: Himachal Pradesh Medha Protsahan Yojana
+Category: Student
+Level: State
+Description: Himachal Pradesh scheme providing coaching assistance to students from economically weaker sections for competitive examinations including NEET, JEE, CLAT, and UPSC.
+Eligibility: HP domicile students with minimum 75% marks in Class 12 (65% for SC/ST/OBC). Family income not exceeding Rs 2.5 lakh per annum. First-generation learner preference given.
+Benefits: Rs 1 lakh per year for coaching at reputed institutes in and outside HP. Selected through merit-cum-means basis. Covers coaching fees, study material, and incidental expenses.
+Apply Link: https://himachal.nic.in/en-IN/department-of-higher-education.html
+
+Scheme: Swachh Bharat Mission Grameen
+Category: Housing
+Level: Central
+Description: Rural sanitation mission aimed at achieving open defecation free status across rural India by accelerating access to and use of sanitation facilities through individual household toilets.
+Eligibility: BPL households, SC/ST households, households with differently-abled persons or elderly members, small and marginal farmers, and landless labourers with houses in rural areas.
+Benefits: Incentive of Rs 12,000 per household for construction of individual household latrine. Awareness programs, community-led total sanitation, and solid liquid waste management support.
+Apply Link: https://swachhbharatmission.gov.in
+
+Scheme: Pradhan Mantri Gram Sadak Yojana
+Category: Housing
+Level: Central
+Description: Rural road connectivity scheme providing all-weather road access to unconnected habitations in rural areas to improve access to economic and social services.
+Eligibility: Unconnected habitations with population of 500 and above in plain areas and 250 and above in hilly, tribal, and desert areas, LWE affected areas, and north-eastern states.
+Benefits: All-weather road connectivity, improved access to markets, schools, hospitals, and government services. Creates rural employment during construction. Enhanced quality of rural life.
+Apply Link: https://pmgsy.nic.in
+
+Scheme: Digital India Initiative
+Category: Employment
+Level: Central
+Description: Flagship programme to transform India into a digitally empowered society and knowledge economy ensuring government services are electronically available to citizens.
+Eligibility: All citizens of India for various services. Rural and underserved communities have priority access through Common Service Centers and BPOs established in rural areas.
+Benefits: Digital literacy for 6 crore rural households, BPO jobs in rural areas, Common Service Center digital services, DigiLocker for document storage, high-speed internet in villages.
+Apply Link: https://digitalindia.gov.in
+
+Scheme: Paramparagat Krishi Vikas Yojana
+Category: Farmer
+Level: Central
+Description: Promotes traditional and organic farming methods through cluster approach helping farmers form groups to produce organic produce commercially with government support.
+Eligibility: Farmers willing to shift to organic farming forming clusters of at least 50 farmers covering minimum 50 acres of contiguous land for organic certification.
+Benefits: Rs 50,000 per acre over 3 years for organic inputs, certification support, capacity building and training, market linkage development, and organic certification facilitation.
+Apply Link: https://pgsindia-ncof.gov.in/pkvy
+
+Scheme: PM Kusum Solar Scheme
+Category: Farmer
+Level: Central
+Description: Provides energy and water security to farmers through solarization of agriculture pumps and establishment of grid-connected solar power plants on barren or fallow land.
+Eligibility: All farmers especially those with diesel powered irrigation pumps. Individual farmers, water user associations, panchayats, and Farmer Producer Organizations eligible.
+Benefits: 60% subsidy for solar pumps with farmers paying only 10% cost. Additional income by selling surplus solar power to DISCOM. Reduced diesel expenses. Renewable energy access.
+Apply Link: https://mnre.gov.in/pm-kusum
+
+Scheme: PM Garib Kalyan Anna Yojana
+Category: Health
+Level: Central
+Description: Food security scheme providing free food grains to poor and vulnerable sections of society under National Food Security Act to ensure no one goes hungry.
+Eligibility: NFSA beneficiaries covered under Antyodaya Anna Yojana and Priority Households, approximately 80 crore beneficiaries across all states and union territories of India.
+Benefits: 5 kg food grain per person per month free of cost. Beneficiaries also receive their regular NFSA entitlements. Largest food security program globally ensuring food access.
+Apply Link: https://dfpd.gov.in/pmgkay.htm
+
+Scheme: Pradhan Mantri Vaya Vandana Yojana
+Category: Health
+Level: Central
+Description: Pension scheme for senior citizens above 60 years providing assured pension at guaranteed return through LIC of India for protection against falling interest rate scenario.
+Eligibility: Senior citizens aged 60 years and above. No upper age limit. Purchase price based pension plan available through LIC. Indian citizen mandatory.
+Benefits: Assured pension at 7.4% per annum payable monthly for 10 years. Loan facility up to 75% of purchase price after 3 years. Premature exit allowed for critical illness treatment.
+Apply Link: https://licindia.in
+
+Scheme: Working Women Hostel
+Category: Women
+Level: Central
+Description: Provides safe and affordable accommodation to working women staying away from families with day care facilities for children enabling them to pursue employment opportunities.
+Eligibility: Single women, married women with or without children, widows, divorcees, and women separated from husbands who are working or seeking employment away from hometown.
+Benefits: Safe hostel accommodation, day care center for children, mess facility, indoor games, reading room, training facilities. Subsidized charges for those with income below Rs 50,000 per month.
+Apply Link: https://wcd.nic.in/schemes/working-women-hostel
+
+Scheme: Kasturba Gandhi Balika Vidyalaya
+Category: Women
+Level: Central
+Description: Residential upper primary schools for girls from disadvantaged communities in educationally backward blocks ensuring access to quality education with boarding facilities.
+Eligibility: Girls from SC, ST, OBC, and minority communities in Classes 6 to 12 in educationally backward blocks where female literacy rate is below national average.
+Benefits: Free residential education, free uniforms, books, stationery, nutritious food, accommodation, medical facilities, vocational training, bridge courses, and computer education.
+Apply Link: https://samagra.education.gov.in
+
+Scheme: Mid Day Meal Scheme PM Poshan
+Category: Student
+Level: Central
+Description: World's largest school meal program providing hot cooked nutritious meals to students in government schools daily to improve nutritional status and increase school enrollment and attendance.
+Eligibility: Students enrolled in Classes 1 to 8 in all government and government-aided schools, NLM and EGS centers across all states and union territories of India.
+Benefits: Free hot cooked nutritious meal every school day meeting one-third daily nutritional requirement. Improves enrollment and attendance, reduces dropout, and addresses hunger and malnutrition.
+Apply Link: https://pmposhan.education.gov.in
+
+Scheme: Pradhan Mantri Rojgar Protsahan Yojana
+Category: Employment
+Level: Central
+Description: Incentivizes employers to generate new employment by paying entire employer contribution towards EPF and EPS for new employees earning up to Rs 15,000 per month for three years.
+Eligibility: EPFO-registered establishments with new employees earning monthly wages up to Rs 15,000 having Aadhaar-linked UAN and joining on or after April 1, 2016.
+Benefits: Government pays 12% employer contribution to EPF for 3 years. Full EPS contribution also borne by government. Reduces employment cost for employers encouraging new hiring significantly.
+Apply Link: https://pmrpy.gov.in
+
+Scheme: National Food Security Mission
+Category: Farmer
+Level: Central
+Description: Increases production of rice, wheat, pulses, coarse cereals, and commercial crops through area expansion and productivity enhancement in identified districts across India.
+Eligibility: Farmers in mission-covered districts. Applicable to all farmer categories. Implements through state government departments of agriculture and allied sectors.
+Benefits: Free or subsidized improved variety seeds, demonstrations of best practices, farm machinery at subsidized rates, technical training, soil testing, integrated crop management support.
+Apply Link: https://nfsm.gov.in
+
+Scheme: Apna Ghar Apni Dukaan Delhi
+Category: Employment
+Level: State
+Description: Delhi government scheme providing affordable integrated housing cum commercial spaces to poor and lower middle class families to provide secure residential and livelihood spaces.
+Eligibility: Delhi residents from economically weaker sections with annual family income below Rs 1 lakh qualifying under EWS category of Delhi Development Authority housing schemes.
+Benefits: Affordable residential flats integrated with commercial shop spaces at subsidized rates. Easy installment facility, secure tenure, reduced living and business establishment costs.
+Apply Link: https://dda.gov.in/housing
+
+Scheme: Mukhyamantri Medhavi Vidyarthi Yojana
+Category: Student
+Level: State
+Description: Madhya Pradesh scheme for meritorious students providing full or partial fee reimbursement for higher education in engineering, medical, law, and management courses at recognized institutions.
+Eligibility: MP domicile students passing Class 12 from MP board with JEE rank up to 50,000 or NEET qualifying score. Family income must not exceed Rs 6 lakh per annum.
+Benefits: Full fee reimbursement at government colleges. Up to Rs 1.5 lakh for private engineering, up to Rs 70,000 for private B.Sc. Agriculture. Management and law courses also covered.
+Apply Link: https://scholarshipportal.mp.nic.in
+
+Scheme: Samagra Shiksha Abhiyan
+Category: Student
+Level: Central
+Description: Integrated scheme for school education from pre-primary to Class 12 level aimed at ensuring inclusive and equitable quality education with improved learning outcomes.
+Eligibility: All students from pre-primary to Class 12 in government and government-aided schools. Special provisions for SC, ST, minority, disabled, and girls from weaker sections.
+Benefits: Free textbooks, uniform, stationery, remedial teaching, infrastructure development, digital education tools, vocational education, teacher training, and special education support.
+Apply Link: https://samagra.education.gov.in

@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --saffron:      #FF9933;
+  --deep-saffron: #e07a1e;
+  --india-green:  #138808;
+  --navy:         #000080;
+  --cream:        #FDFAF5;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Noto Sans', system-ui, sans-serif;
+  background-color: var(--cream);
+  color: #1a1a2e;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Tricolor bar ── */
+.tricolor-bar {
+  background: linear-gradient(90deg, var(--saffron) 33.3%, #fff 33.3% 66.6%, var(--india-green) 66.6%);
+  height: 4px;
+}
+
+/* ── Skeleton shimmer ── */
+.skeleton {
+  background: linear-gradient(90deg, #f0e9df 25%, #e8ddd0 50%, #f0e9df 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.6s ease-in-out infinite;
+  border-radius: 8px;
+}
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ── Card hover lift ── */
+.scheme-card {
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+.scheme-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 36px rgba(0,0,0,.10);
+}
+
+/* ── Search ring ── */
+.search-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255,153,51,.30);
+}
+
+/* ── CTA button ── */
+.cta-btn {
+  background: linear-gradient(135deg, var(--saffron), var(--deep-saffron));
+  transition: transform .18s, box-shadow .18s;
+}
+.cta-btn:hover  { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(255,153,51,.40); }
+.cta-btn:active { transform: translateY(0); }
+
+/* ── Spinner (Ashoka Chakra inspired) ── */
+.chakra-spin {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  border: 3px solid rgba(0,0,128,.12);
+  border-top-color: var(--navy);
+  animation: spin .8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ── Gradient text ── */
+.grad-text {
+  background: linear-gradient(135deg, var(--deep-saffron), var(--saffron));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Fade-up stagger ── */
+.fade-up { opacity: 0; animation: fadeUp .4s ease-out forwards; }
+.delay-1 { animation-delay: .06s; }
+.delay-2 { animation-delay: .12s; }
+.delay-3 { animation-delay: .18s; }
+.delay-4 { animation-delay: .24s; }
+.delay-5 { animation-delay: .30s; }
+.delay-6 { animation-delay: .36s; }
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar        { width: 5px; }
+::-webkit-scrollbar-track  { background: #f5f0e8; }
+::-webkit-scrollbar-thumb  { background: #c9a87c; border-radius: 3px; }
